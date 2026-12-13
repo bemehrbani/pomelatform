@@ -25,6 +25,7 @@ Whenever an AI agent or contributor begins a task across the monorepo, they shou
 | **03** | [03_TECH_STACK_ARCHITECTURE.md](file:///Users/mahdifarimani/Documents/AntiGravity/Pomegroup/context/03_TECH_STACK_ARCHITECTURE.md) | Engineering standards, frameworks (Next.js 16, Cloudflare, Telegram Bots, Python), coding rules | Feature development, code reviews, architectural planning, CI/CD setup |
 | **04** | [04_OPERATIONAL_PLAYBOOKS.md](file:///Users/mahdifarimani/Documents/AntiGravity/Pomegroup/context/04_OPERATIONAL_PLAYBOOKS.md) | AI agent workflows, Loop Engineering, Finnish compliance (PRH, Vero, Soteri), Git conventions | Daily task execution, git commits, deploying services, legal/tax compliance |
 | **05** | [05_BUSINESS_FINLAND_SPRINT_KB.md](file:///Users/mahdifarimani/Documents/AntiGravity/Pomegroup/context/05_BUSINESS_FINLAND_SPRINT_KB.md) | Master Business Finland Sprint Funding grant knowledge base, legal framework, rules & playbooks | Applying for BF Sprint grant (€100k), budgeting, procurement, auditing, venture building |
+| **06** | [06_DECISION_LOG.md](file:///Users/mahdifarimani/Documents/AntiGravity/Pomegroup/context/06_DECISION_LOG.md) | Canonical studio strategic, portfolio, and domain/infrastructure decision ledger | Checking discontinued/exited domains, portfolio lifecycle decisions, and infra retirements |
 
 ---
 

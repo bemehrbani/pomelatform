@@ -116,6 +116,7 @@ All exited or inactive (>2 months) projects are preserved intact (including any 
 | **`HadiVaeziApp`** | **Archived** | Smart thermostat Android companion app & Faratherm proposal. |
 | **`mfa-finland` & `fcIralco`** | **Archived** | Public relations, stakeholder mapping, and digital verification reports. |
 | **`Hani Sharifi`, `HesamMashhady`, `AminShurabi`** | **Archived** | Completed Finland & Istanbul business/residency advisory roadmaps. |
+| **`SkinScope` (`skinscope.online`)** | **Discontinued (Dec 2026)** | Dermatology AI concept (`DEC-PG-2026-001` in [06_DECISION_LOG.md](file:///Users/mahdifarimani/Documents/AntiGravity/Pomegroup/context/06_DECISION_LOG.md)). Domain `skinscope.online` intentionally not renewed at `2026-12-13` expiry; server `65.109.198.200` retained solely for `peopleforpeace.live`. |
 
 ---
 
